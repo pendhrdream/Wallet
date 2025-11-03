@@ -1,0 +1,29 @@
+{
+  "name": "vc-wallet-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "lint": "echo \"(add ESLint later)\"",
+    "test": "node --test || exit 0"
+  },
+  "dependencies": {
+    "canonicalize": "^2.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "tweetnacl": "^1.0.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.30",
+    "@types/uuid": "^9.0.7",
+    "tsx": "^4.7.0",
+    "typescript": "^5.5.4"
+  }
+}

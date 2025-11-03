@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs (root and per service)
+dist/
+build/
+*.tsbuildinfo
+frontend/dist/
+backend/dist/
+
+# Environment variables
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (credentials and keys – keep structure but ignore content)
+data/credentials.json
+data/keys.json
+!data/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Docker
+*.tar
+
+# Testing
+coverage/
+.nyc_output/
+config.bat
